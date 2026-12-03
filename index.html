@@ -18,7 +18,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="meta">App: Gadi Khata &middot; Package: <code>com.gadikhata.app</code> &middot; Developer: Sofixs Private Limited &middot; Effective date: November 26, 2026</p>
+  <p class="meta">App: Gadi Khata &middot; Package: <code>com.gadikhata.app</code> &middot; Developer: Sofixs Private Limited &middot; Effective date: December 3, 2026</p>
 
   <p class="lede">Gadi Khata is an offline-first vehicle accounting and GPS duty-tracking app for fleet owners and drivers. This policy explains what information the app handles, why it handles it, and what choices you have.</p>
 
@@ -26,13 +26,13 @@
   <p>If cloud sign-in is enabled for your organization, you create an account with a username (email address or phone number) and password. You also enter vehicle, driver, trip, fuel, expense, cash handover, settlement, salary, and report information. If cloud sign-in is not configured, the app still works locally on your device and no online account is created.</p>
 
   <h2>Location information</h2>
-  <p>When a driver starts duty tracking, Gadi Khata records GPS locations so the vehicle route, automatic daily movement summaries, and hourly owner snapshots can be produced. The app requests foreground and background location permission only for this driver-initiated duty workflow. A persistent notification is shown while tracking is active. Location is saved on the device first and shared with the vehicle owner within the same organization when cloud sync is configured.</p>
+  <p>When a driver starts duty tracking, Gadi Khata records GPS locations so the vehicle route, automatic daily movement summaries, and hourly owner snapshots can be produced. The app may use approximate location (for example, a coarse network-based fix) and precise GPS location for these route records. The app requests foreground and background location permission only for this driver-initiated duty workflow. A persistent notification is shown while tracking is active. Location is saved on the device first and shared with the vehicle owner within the same organization when cloud sync is configured.</p>
 
   <h2>How information is used</h2>
   <p>We use the information only to provide Gadi Khata features: maintaining vehicle and driver records, calculating trips and distances, generating daily/weekly/monthly/yearly reports, showing owner notifications, and syncing queued records when network and cloud credentials are available. We do not use your data for advertising, profiling, or sale to third parties.</p>
 
   <h2>Sharing and processors</h2>
-  <p>Records may be shared with the owner and authorized users of the same organization. When cloud features are configured, Firebase Authentication and Cloud Firestore (Google Cloud) act as processors for sign-in, data storage, synchronization, and push notifications. Google Play may collect standard store and installation information under its own policies. We do not sell personal data.</p>
+  <p>Records may be shared with the owner and authorized users of the same organization. When cloud features are configured, Firebase Authentication and Cloud Firestore (Google Cloud) act as processors for sign-in, data storage, synchronization, and push notifications. Expo Push (Expo Application Services) acts as a processor for delivering opt-in push notifications when cloud notifications are enabled. Google Play may collect standard store and installation information under its own policies. We do not sell personal data.</p>
 
   <h2>Offline-first storage</h2>
   <p>The app stores records in a local SQLite database on your device. When offline, new records remain queued and sync later. When cloud credentials are absent, the app clearly indicates local-only mode and records stay on the device. Backup and restore files are shared only through the sharing action you choose.</p>
@@ -44,7 +44,7 @@
   <ul>
     <li><strong>Location / background location / foreground service:</strong> duty route recording and automatic daily/hourly summaries.</li>
     <li><strong>Notifications:</strong> tracking status, approvals, settlements, and sync events.</li>
-    <li><strong>Camera:</strong> receipt and odometer photos you choose to attach.</li>
+    <li><strong>Files and sharing:</strong> export or restore a backup and share report files only when you choose to do so.</li>
     <li><strong>Network:</strong> offline sync and cloud features.</li>
     <li><strong>Wake lock / boot receiver:</strong> resume supported tracking status after device restarts.</li>
   </ul>
